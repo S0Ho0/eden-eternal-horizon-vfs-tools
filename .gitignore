@@ -1,0 +1,23 @@
+# Sensitive runtime dumps & extracted game data
+horizon_vfs_key.json
+*_key.json
+*.key
+index.json
+*.vfs
+unpacked_assets/
+unpacked/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments & env secrets
+.env*
+.venv/
+venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
